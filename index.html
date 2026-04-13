@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JPM Marketplace GOD MODE</title>
+  <script src="https://cdn.tailwindcss.com"></script>  <style>
+    body { margin:0; overflow:hidden; background:#020617; font-family:sans-serif; }
+
+    /* BACKGROUND ANIME SUPER */
+    .anime-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background: linear-gradient(270deg,#0ea5e9,#9333ea,#1e3a8a,#0ea5e9);
+      background-size: 800% 800%;
+      animation: bgMove 20s ease infinite;
+    }
+
+    @keyframes bgMove {
+      0% {background-position:0% 50%}
+      50% {background-position:100% 50%}
+      100% {background-position:0% 50%}
+    }
+
+    /* BINTANG */
+    .stars::before {
+      content:"";
+      position:fixed;
+      width:100%; height:100%;
+      background:radial-gradient(white 1px, transparent 1px);
+      background-size:3px 3px;
+      opacity:0.3;
+      animation:stars 40s linear infinite;
+      z-index:-2;
+    }
+
+    @keyframes stars {
+      from {transform:translateY(0)}
+      to {transform:translateY(-500px)}
+    }
+
+    /* HUJAN ANIME */
+    .rain::after {
+      content:"";
+      position:fixed;
+      width:100%; height:100%;
+      background: repeating-linear-gradient(
+        transparent,
+        transparent 2px,
+        rgba(255,255,255,0.05) 3px
+      );
+      animation:rain 0.3s linear infinite;
+      z-index:-1;
+    }
+
+    @keyframes rain {
+      from {transform:translateY(0)}
+      to {transform:translateY(10px)}
+    }
+
+    .glass {
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    /* TOMBOL SUPER */
+    .btn {
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { box-shadow:0 0 10px #22c55e; }
+      to { box-shadow:0 0 25px #22c55e; }
+    }
+
+    /* FLOAT CARD */
+    .float {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%,100% {transform:translateY(0)}
+      50% {transform:translateY(-10px)}
+    }
+
+  </style></head><body class="text-white stars rain"><div class="anime-bg"></div><div class="max-w-5xl mx-auto p-4">  <h1 class="text-4xl font-bold text-center mb-6 float">⚡ JPM GOD MODE ⚡</h1>  <!-- HARGA -->  <div class="glass rounded-2xl p-5 mb-6 shadow-xl float">
+    <h2 class="text-2xl mb-4">📦 Daftar Harga</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-sm">
+      <div>5K = 50 Member</div>
+      <div>6K = 60 Member</div>
+      <div>7K = 70 Member</div>
+      <div>8K = 80 Member</div>
+      <div>9K = 90 Member</div>
+      <div>10K = 100 Member</div>
+      <div>15K = 150 Member</div>
+      <div>20K = 200 Member</div>
+      <div>25K = 250 Member</div>
+      <div>30K = 300 Member</div>
+      <div>35K = 350 Member</div>
+      <div>40K = 400 Member</div>
+      <div>45K = 450 Member</div>
+      <div>50K = 513 Member ⭐</div>
+      <div>100K = FULL MEMBER 💯</div>
+    </div>
+  </div>  <!-- PEMBAYARAN -->  <div class="glass rounded-2xl p-5 mb-6 shadow-xl float">
+    <h2 class="text-2xl mb-4">💳 Pembayaran</h2>
+    <p>DANA: <b>087864484313</b> (RIZKI)</p>
+    <p>GOPAY: <b>087864484313</b> (RIZKI)</p>
+    <p class="text-sm mt-2 text-gray-300">📌 QRIS: bisa minta ke admin</p>
+  </div>  <!-- ORDER -->  <div class="glass rounded-2xl p-6 shadow-xl text-center float">
+    <h2 class="text-2xl mb-4">🛒 Order Sekarang</h2>
+    <a href="https://wa.me/639752925414?text=Mau+Order+JPM+Bang" target="_blank">
+      <button class="bg-green-500 hover:bg-green-600 px-6 py-3 rounded-xl text-lg btn">
+        🚀 ORDER SEKARANG
+      </button>
+    </a>
+  </div></div></body>
+</html>
